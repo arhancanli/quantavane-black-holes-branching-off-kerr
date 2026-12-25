@@ -1,6 +1,6 @@
 # Black holes branching off Kerr in quadratic gravity
 
-**Arhan Canli** (Quantavane). Preprint, 25 December 2026, version 1.0: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
+**Arhan Canli** (Quantavane). Preprint, 26 December 2026, version 1.1: `paper/main.tex`, `paper/main.pdf`. Not peer reviewed.
 
 ## The question
 Quadratic gravity, γR − αC² + βR², contains a massive spin-2 field of mass m besides the graviton. Every Kerr black hole is also a solution of this theory. Are there other rotating black holes near Kerr, and at which masses and spins do they begin?
@@ -21,7 +21,7 @@ The curve of critical masses is therefore known in numbers. What is added is pro
 5. **By-product** in five-dimensional general relativity without matter: black strings that are not uniform, near every Kerr string.
 
 ## What is not shown
-- That there is exactly one threshold for each spin. We prove an odd number; the numbers show one at every spin computed.
+- That there is exactly one threshold for each spin. We prove an odd number; the numbers show one at every spin computed here. Added in version 1.1: for |a|/M ≤ 1/2 there is exactly one (above 2/5 with computer assistance), and near extremal spin the number tends to infinity ([paper on the number of thresholds](https://github.com/arhancanli/quantavane-kerr-number-of-thresholds)).
 - On which side of the threshold the holes lie, how far the branch goes, whether they are stable, and what their mass and entropy are.
 - Uniqueness farther away from Kerr, or, at spin different from zero, for holes that lack the reflection symmetry or the symmetry under t, φ → −t, −φ.
 - That nature uses this theory. Its massive field is a ghost, that is, its kinetic term has the wrong sign.
