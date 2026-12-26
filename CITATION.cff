@@ -7,7 +7,7 @@ authors:
     affiliation: Quantavane
     email: arhan@quantavane.com
 date-released: 2026-12-26
-version: "1.1"
+version: "1.2"
 license: CC-BY-4.0
 repository-code: "https://github.com/arhancanli/quantavane-black-holes-branching-off-kerr"
 preferred-citation:
@@ -20,6 +20,20 @@ preferred-citation:
   year: 2026
   url: "https://github.com/arhancanli/quantavane-black-holes-branching-off-kerr"
 references:
+  - type: article
+    title: "The number of thresholds of a Kerr black hole for a massive spin-2 field"
+    authors:
+      - family-names: "Canli"
+        given-names: "Arhan"
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-kerr-number-of-thresholds"
+  - type: article
+    title: "Stability and thermodynamics of black holes that branch off Kerr in quadratic gravity"
+    authors:
+      - family-names: "Canli"
+        given-names: "Arhan"
+    year: 2026
+    url: "https://github.com/arhancanli/quantavane-kerr-branches-stability"
   - type: article
     title: "Black hole superradiant instability for massive spin-2 fields"
     authors:
